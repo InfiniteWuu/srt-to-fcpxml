@@ -1,0 +1,9 @@
+.DS_Store
+
+# 构建产物
+SRT转FCPXML.app/
+*.zip
+
+# 转换输出与测试素材
+*.fcpxml
+*.srt
